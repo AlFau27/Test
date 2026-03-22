@@ -1,0 +1,21 @@
+IMAGES À AJOUTER DANS CE DOSSIER
+=================================
+
+Nommez vos fichiers exactement comme suit :
+
+  portrait.jpg           → Votre photo (section À propos)
+  livre-couverture.jpg   → Couverture du livre "De l'or... et des putes?"
+  expo-femmes-01.jpg     → Affiche de l'expo "Les Femmes Pionnières" (image large)
+  expo-femmes-02.jpg     → Photo de l'exposition (corde à linge)
+  expo-femmes-03.jpg     → Photo de l'exposition (vêtements et panneaux)
+  expo-femmes-04.jpg     → Photo de l'exposition (vitrines et artefacts)
+  expo-mines-thumb.jpg   → Image miniature pour l'expo virtuelle Rouyn-Noranda
+  expo-roc-thumb.jpg     → Image miniature pour l'expo virtuelle Roc-d'Or
+
+FORMATS RECOMMANDÉS
+-------------------
+  - Format : JPG ou WEBP
+  - Résolution : minimum 1200px de large
+  - Taille : idéalement sous 400 Ko par fichier (compresser sur squoosh.app)
+
+Le site fonctionne même sans images (des fonds sombres s'affichent en attendant).

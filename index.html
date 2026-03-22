@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Alexandre Faucher, historien spécialisé en histoire sociale de l'Abitibi-Témiscamingue. Auteur, commissaire d'expositions.">
+    <title>Alexandre Faucher — Historien</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Grain overlay (texture archive) -->
+    <div class="grain-overlay" aria-hidden="true"></div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-inner">
+            <a href="#accueil" class="nav-logo">A.F.</a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#apropos">À propos</a></li>
+                <li><a href="#livre">Le livre</a></li>
+                <li><a href="#expositions">Expositions</a></li>
+                <li><a href="#contact" class="nav-cta">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Ouvrir le menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="accueil">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="hero-content">
+            <p class="hero-eyebrow">Historien · Auteur · Commissaire d'expositions</p>
+            <h1 class="hero-title">
+                <span class="hero-firstname">Alexandre</span>
+                <span class="hero-lastname">Faucher</span>
+            </h1>
+            <div class="hero-line" aria-hidden="true"></div>
+            <p class="hero-desc">Spécialiste de l'histoire sociale de l'Abitibi-Témiscamingue</p>
+            <div class="hero-actions">
+                <a href="#livre" class="btn btn-primary">Découvrir le livre</a>
+                <a href="#expositions" class="btn btn-ghost">Voir les expositions</a>
+            </div>
+        </div>
+        <div class="hero-scroll" aria-hidden="true">
+            <span>Défiler</span>
+            <div class="hero-scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ===== À PROPOS ===== -->
+    <section class="section apropos" id="apropos">
+        <div class="container">
+            <div class="section-label">À propos</div>
+            <div class="apropos-grid">
+                <div class="apropos-text">
+                    <h2 class="section-title">Raconter l'histoire<br><em>de chez nous</em></h2>
+                    <p>Alexandre Faucher est historien spécialisé dans l'histoire sociale et culturelle de l'Abitibi-Témiscamingue. Son travail s'intéresse aux mémoires ordinaires, aux communautés ouvrières et aux récits longtemps laissés en marge des grandes histoires officielles.</p>
+                    <p>Chercheur rigoureux autant que passionné de vulgarisation, il a œuvré tant dans le domaine de l'édition que de la muséologie, concevant des expositions qui mettent en valeur le patrimoine régional auprès du grand public.</p>
+                    <p>Son approche conjugue archive et narration, document et émotion, pour donner voix à des pans méconnus du passé québécois.</p>
+                    <a href="#contact" class="btn btn-outline">Me contacter pour un projet</a>
+                </div>
+                <div class="apropos-visual">
+                    <div class="apropos-img-wrap">
+                        <!-- REMPLACER : ajouter votre photo sous images/portrait.jpg -->
+                        <img src="images/portrait.jpg" alt="Alexandre Faucher, historien" class="apropos-img" onerror="this.style.display='none'">
+                    </div>
+                    <div class="apropos-badge">
+                        <span class="badge-number">3</span>
+                        <span class="badge-text">expositions<br>réalisées</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== LE LIVRE ===== -->
+    <section class="section livre" id="livre">
+        <div class="container">
+            <div class="section-label">Publication</div>
+            <div class="livre-grid">
+                <div class="livre-cover-wrap">
+                    <div class="livre-cover">
+                        <!-- REMPLACER : ajouter la couverture sous images/livre-couverture.jpg -->
+                        <img src="images/livre-couverture.jpg" alt="Couverture — De l'or... et des putes?" class="livre-img">
+                    </div>
+                </div>
+                <div class="livre-info">
+                    <p class="livre-collection">Collection Mémoire vive &nbsp;·&nbsp; Éditions du Quartz</p>
+                    <h2 class="livre-title">
+                        De l'or…
+                        <em>et des putes&nbsp;?</em>
+                    </h2>
+                    <div class="livre-divider" aria-hidden="true"></div>
+                    <p class="livre-desc">Dans les années 1920 et 1930, alors que la fièvre de l'or s'empare de l'Abitibi, une autre économie s'organise dans l'ombre des mines. Ce livre reconstitue avec minutie et humanité le quotidien de femmes que l'histoire officielle a longtemps ignorées, au cœur d'une région en pleine construction de son identité.</p>
+                    <p class="livre-desc">Un récit qui dérange autant qu'il éclaire — ancré dans la rigueur de l'archive et la chaleur du récit.</p>
+                    <a href="https://www.leslibraires.ca/livres/9782924031155" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                        Acheter chez Les Libraires
+                        <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== EXPOSITIONS ===== -->
+    <section class="section expositions" id="expositions">
+        <div class="container">
+            <div class="section-label">Expositions</div>
+            <h2 class="section-title">Mettre le passé<br><em>en scène</em></h2>
+            <p class="section-intro">De la salle de musée à l'écran, chaque exposition est une invitation à redécouvrir un fragment d'histoire habituelle souvent ignoré.</p>
+
+            <!-- Expositions virtuelles -->
+            <div class="expo-category">
+                <h3 class="expo-category-title">
+                    <span class="expo-type-tag">En ligne</span>
+                    Expositions virtuelles
+                </h3>
+                <div class="expo-grid-virtual">
+
+                    <article class="expo-card">
+                        <div class="expo-card-img-wrap">
+                            <!-- REMPLACER : ajouter une image sous images/expo-mines-thumb.jpg -->
+                            <div class="expo-card-img" style="background-image: url('images/expo-mines-thumb.jpg');"></div>
+                            <div class="expo-card-overlay" aria-hidden="true"></div>
+                        </div>
+                        <div class="expo-card-body">
+                            <span class="expo-tag">Exposition virtuelle · Bilingue</span>
+                            <h4 class="expo-card-title">Rouyn-Noranda,<br>une histoire de mines</h4>
+                            <p class="expo-card-desc">Un parcours numérique dans l'histoire minière de Rouyn-Noranda, des premiers claims jusqu'à l'industrie contemporaine. Archives, témoignages et patrimoine photographique.</p>
+                            <a href="https://www.histoiresdecheznous.ca/v2/rouyn-noranda-une-histoire-de-mines_a-mining-story/" target="_blank" rel="noopener noreferrer" class="expo-link">
+                                Visiter l'exposition
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="expo-card">
+                        <div class="expo-card-img-wrap">
+                            <!-- REMPLACER : ajouter une image sous images/expo-roc-thumb.jpg -->
+                            <div class="expo-card-img" style="background-image: url('images/expo-roc-thumb.jpg');"></div>
+                            <div class="expo-card-overlay" aria-hidden="true"></div>
+                        </div>
+                        <div class="expo-card-body">
+                            <span class="expo-tag">Exposition virtuelle · Bilingue</span>
+                            <h4 class="expo-card-title">Village minier<br>Roc-d'Or</h4>
+                            <p class="expo-card-desc">Plongée dans l'histoire du village minier Roc-d'Or, site patrimonial exceptionnel de l'Abitibi-Témiscamingue dont la mémoire mérite d'être préservée.</p>
+                            <a href="https://www.histoiresdecheznous.ca/v2/village-minier-roc-d-or_mining-village/" target="_blank" rel="noopener noreferrer" class="expo-link">
+                                Visiter l'exposition
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                            </a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+
+            <!-- Expositions physiques -->
+            <div class="expo-category">
+                <h3 class="expo-category-title">
+                    <span class="expo-type-tag expo-type-tag--physical">En salle</span>
+                    Expositions physiques
+                </h3>
+
+                <article class="expo-physical">
+                    <div class="expo-physical-header">
+                        <div>
+                            <span class="expo-tag">Exposition · La Corporation de la Maison Dumulon</span>
+                            <h4 class="expo-physical-title">Les Femmes Pionnières<br>de Rouyn-Noranda</h4>
+                        </div>
+                    </div>
+                    <p class="expo-physical-desc">Une exposition immersive rendant hommage aux femmes qui ont bâti Rouyn-Noranda. À travers archives photographiques, objets du quotidien et panneaux interprétatifs, l'exposition retrace les rôles multiples — souvent invisibilisés — des femmes dans la construction d'une région minière.</p>
+
+                    <!-- Galerie photos -->
+                    <div class="expo-gallery">
+                        <div class="gallery-grid">
+                            <!-- REMPLACER : ajouter vos 4 photos sous images/expo-femmes-01.jpg à 04.jpg -->
+                            <figure class="gallery-item gallery-item--wide">
+                                <img src="images/expo-femmes-01.jpg" alt="Affiche de l'exposition Les Femmes Pionnières de Rouyn-Noranda">
+                            </figure>
+                            <figure class="gallery-item">
+                                <img src="images/expo-femmes-02.jpg" alt="Vue de l'exposition — corde à linge suspendue">
+                            </figure>
+                            <figure class="gallery-item">
+                                <img src="images/expo-femmes-03.jpg" alt="Vue de l'exposition — vêtements d'époque et panneaux">
+                            </figure>
+                            <figure class="gallery-item">
+                                <img src="images/expo-femmes-04.jpg" alt="Vue de l'exposition — vitrines et artefacts">
+                            </figure>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Section pour futures expositions -->
+                <div class="expo-coming">
+                    D'autres expositions seront ajoutées prochainement.
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="contact-inner">
+                <div class="section-label section-label--center">Contact</div>
+                <h2 class="section-title">Un projet<br><em>en tête&nbsp;?</em></h2>
+                <p class="contact-desc">Pour tout mandat de recherche historique, conception d'exposition, rédaction ou consultation, je suis disponible à discuter de votre projet.</p>
+                <!-- REMPLACER : mettre votre adresse courriel -->
+                <a href="mailto:votre@courriel.com" class="btn btn-primary btn-large">
+                    Envoyer un message
+                </a>
+                <p class="contact-note">Remplacer l'adresse courriel dans le fichier index.html</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PIED DE PAGE ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-inner">
+                <p class="footer-name">Alexandre Faucher</p>
+                <p class="footer-role">Historien &nbsp;·&nbsp; Abitibi-Témiscamingue</p>
+                <p class="footer-copy">&copy; 2025 Alexandre Faucher. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
